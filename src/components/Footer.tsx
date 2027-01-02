@@ -10,15 +10,9 @@ import { signInHref } from "@/lib/sign-in-href";
 import { usePathname } from "next/navigation";
 import { useSession } from "next-auth/react";
 import { useId, useState, type CSSProperties, type ReactNode } from "react";
-import {
-  ChevronDown,
-  Github,
-  Linkedin,
-  Mail,
-  MessageCircle,
-  MessagesSquare,
-} from "lucide-react";
+import { ChevronDown, Github, Linkedin, Mail } from "lucide-react";
 import "./footer.css";
+import { DiscordIcon, WhatsAppIcon } from "./wrapped/SocialIcons";
 
 const year = new Date().getFullYear();
 
@@ -87,13 +81,13 @@ const SOCIAL_LINKS = [
     label: "Discord",
     color: "var(--c-cyan)",
     href: DISCORD_INVITE_URL,
-    icon: MessageCircle,
+    icon: DiscordIcon,
   },
   {
     label: "WhatsApp",
     color: "var(--c-green)",
     href: WHATSAPP_COMMUNITY_URL,
-    icon: MessagesSquare,
+    icon: WhatsAppIcon,
   },
   {
     label: "Email",
